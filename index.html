@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Школа №98 имени Г.Н. Трошева</title>
+</head>
+<body>
+    <nav class="menu">
+        <div class="menu-container">
+            <div class="logo">Школа №98Ф</div>
+            <div class="menu-links">
+                <a href="#about">О нас</a>
+                <a href="#features">Преимущества</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+            <button class="btn-feedback" id="openModalBtn">Связаться</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-container" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Добро пожаловать в Школу №98Ф</h1>
+            <p class="hero-subtitle">Место, где рождается будущее. Мы создаем условия для развития каждого ребенка.</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">Узнать больше</a>
+                <button class="btn btn-secondary" id="heroFeedbackBtn">Записаться</button>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <div class="preview-container">
+        <video autoplay muted loop playsinline src="15616157944552 (2).mp4"></video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <h2 class="section-title">О нашей школе</h2>
+            <div class="about-content">
+                <p>Муниципальное автономное общеобразовательное учреждение города Краснодар средняя общеобразовательная школа № 98 имени Героя Российской Федерации генерал-полковника Трошева Геннадия Николаевича — это современное образовательное пространство, где традиции встречаются с инновациями.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section section-padding" id="features">
+        <div class="container">
+            <h2 class="section-title">Наши преимущества</h2>
+            <div class="features-cards">
+                <div class="feature-card">
+                    <div class="card-image-container">
+                        <img src="social-services_12130145.png" alt="social-services_12130145.htm">
+                    </div>
+                    <h3>Социальная поддержка</h3>
+                    <p>Помощь семьям ветеранов, инвалидам и пенсионерам. Мы воспитываем чуткость и сострадание.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-image-container">
+                        <img src="flag_5622582.png" alt="Патриотизм">
+                    </div>
+                    <h3>Патриотизм</h3>
+                    <p>Волонтёры занимаются благоустройством памятных мест и заботой о ветеранах войны.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-image-container">
+                        <img src="save-nature_3933894.png" alt="Экология">
+                    </div>
+                    <h3>Экология</h3>
+                    <p>Акции по уборке территорий, посадке деревьев и создание прекрасного школьного сада.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-image-container">
+                        <img src="free-icon-restaurant-3950593.png" alt="ЗОЖ">
+                    </div>
+                    <h3>ЗОЖ</h3>
+                    <p>Активная пропаганда здорового образа жизни и профилактика негативных явлений.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-wrapper section-padding" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Школьная жизнь</h2>
+            <div class="gallery-container">
+                <button class="nav-button prev" id="prevButton">&#10094;</button>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="i.webp" alt="Школа" class="gallery-image">
+                        <div class="image-caption">
+                            <h3>Наша школа</h3>
+                            <p>Главный корпус</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.oneme.ru/i?r=BTE2sh_eZW7g8kugOdIm2NotCFmFO-vSnX4hyamQ-mEhm_cEvwWpWHzdKapm8KRGkGE" alt="Труды" class="gallery-image">
+                        <div class="image-caption">
+                            <h3>Трудовое обучение</h3>
+                            <p>Мастерские</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.oneme.ru/i?r=BTE2sh_eZW7g8kugOdIm2NotrEGVfqIlRgfCBT9dTtPLzPcEvwWpWHzdKapm8KRGkGE" alt="Библиотека" class="gallery-image">
+                        <div class="image-caption">
+                            <h3>Библиотека</h3>
+                            <p>Мир знаний</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.oneme.ru/i?r=BTE2sh_eZW7g8kugOdIm2NotDrZyqcIwkd_YueIpi85VwfcEvwWpWHzdKapm8KRGkGE" alt="Столовая" class="gallery-image">
+                        <div class="image-caption">
+                            <h3>Столовая</h3>
+                            <p>Здоровое питание</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.oneme.ru/i?r=BTE2sh_eZW7g8kugOdIm2NotdirJs9_iviajLJX8eGCuefcEvwWpWHzdKapm8KRGkGE" alt="Актовый зал" class="gallery-image">
+                        <div class="image-caption">
+                            <h3>Актовый зал</h3>
+                            <p>Место творчества</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="nav-button next" id="nextButton">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section section-padding" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Как нас найти?</h2>
+            <div class="map-container">
+                <iframe src="https://makemap.2gis.ru/widget?data=eJw1jkFuhDAMRe_ibtEogQQmOcBU3c2uUqtZIOK2kQJGwSN1irh7DWm9seVv__9WoBwwY3hGGpFzxAX8-wr8mBE8XLDne0aoYM40Y-ZDX2GgRFn0J1Wf9UctOkdO-4eMAZchx5kjTWXx8zIF_Aav1X9tFXyWwMdu95d2pTix3A8kUHHq-YBpzidnjVFtZexJN9qp-ib_MYDvGrPdKhj7-UpLLIErpJ7Bl1vlmqZrO-mtrSDterFzxrRaWWc7LXxEo9B14irklNLrF2J6O7ac77j9AhQDWU4" frameborder="0"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Window -->
+    <div class="modal" id="feedbackModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeModalBtn">&times;</button>
+            <h2>Обратная связь</h2>
+            <p>Оставьте свои контактные данные, и мы свяжемся с вами в ближайшее время.</p>
+            <form id="feedbackForm">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__">
+                </div>
+                <div class="form-group">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Чем мы можем вам помочь?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Отправить</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Школа №98</div>
+                <p>&copy; 2026 Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="#home">Наверх ↑</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
